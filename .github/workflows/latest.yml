@@ -7,7 +7,7 @@ on:
     paths:
       - 'latest.Dockerfile'
       - 'latest-extra.Dockerfile'
-      #- 'latest-ssl.Dockerfile'
+      - 'latest-ssl.Dockerfile'
       - 'latest-ja4.Dockerfile'
       - '.github/workflows/latest.yml'
     tags:
@@ -53,7 +53,7 @@ jobs:
         image:
           - base
           - extra
-          #- ssl
+          - ssl
           - ja4
         arch: [amd64, arm64]
         include:
@@ -132,7 +132,7 @@ jobs:
           image:
             - base
             - extra
-            #- ssl
+            - ssl
             - ja4
 
       steps:
