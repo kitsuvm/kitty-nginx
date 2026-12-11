@@ -1,4 +1,4 @@
-FROM alpine:3.24.4 AS nginx-builder
+FROM alpine:3.25.0 AS nginx-builder
 
 ARG NGINX_VERSION=1.31.11
 ARG PCRE2_VERSION=10.49
