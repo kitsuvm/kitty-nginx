@@ -100,8 +100,8 @@ RUN wget https://zlib.net/zlib-${ZLIB_VERSION}.tar.xz && \
 RUN wget http://nginx.org/download/nginx-${NGINX_VERSION}.tar.gz && \
     tar zxvf nginx-${NGINX_VERSION}.tar.gz
 
-RUN patch -p1 -d openssl < nginx-ssl-fingerprint/patches/openssl-3.6.2.patch && \
-    patch -p1 -d nginx-${NGINX_VERSION} < nginx-ssl-fingerprint/patches/release-1.30.0.patch
+RUN patch -p1 -d openssl < nginx-ssl-fingerprint/patches/openssl-3.5.6.patch && \
+    patch -p1 -d nginx-${NGINX_VERSION} < nginx-ssl-fingerprint/patches/release-1.30.7.patch
 
 
 RUN cd nginx-${NGINX_VERSION} && \
